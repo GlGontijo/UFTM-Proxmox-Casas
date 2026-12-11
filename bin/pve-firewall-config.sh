@@ -75,7 +75,7 @@ enable: 1
 [ALIASES]
 
 CIDR_MGMT 192.168.100.0/24 # CIDR Interface Management
-IP_MGMT 192.168.1.1 # IP Interface Manegement
+IP_MGMT 192.168.100.1 # IP Interface Manegement
 
 [IPSET ipswan-uftm] # Faixas de IPs WAN da UFTM (definidas no wizard)
 
